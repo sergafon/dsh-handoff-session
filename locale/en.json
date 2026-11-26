@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session Handoff",
+    "description": "Save a handoff and searchable transcript, clear the model context in the current chat, and track context pressure below the composer."
+  }
+}

@@ -1,0 +1,8 @@
+- insert:
+    - id: session-handoff
+      name: dsh-handoff-session
+      config:
+        language: ru
+        watch: 0.12
+        recommended: 0.20
+        urgent: 0.30

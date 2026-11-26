@@ -1,0 +1,7 @@
+# Local dependencies and temporary files; dist/ is part of the release.
+node_modules/
+.dsh/
+.tmp/
+*.log
+*.bak
+*.tgz
